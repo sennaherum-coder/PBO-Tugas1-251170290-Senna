@@ -14,5 +14,8 @@
    Menjelaskan data (`__construct`) yang berjalan saat object dibuat dan destructor (`__destruct`) yang berjalan 
    saat object selesai digunakan. Seperti melakukan registrasi sewa mobil dari mulai dan pengembalian mobil ketika sudah selesai.
 
+3. **`03_encapsulation_constant.php`**  
+   Menjelaskan  properti `private` yang diakses melalui getter/setter. File ini bertujuan untuk menjaga data rental serta administrasi sekaligus membatasi akses langsung terhadap data tersebut dari luar kelas. Tujuannya adalah menjaga keamanan dan integritas data agar tidak diubah secara sembarangan
+
 
 
